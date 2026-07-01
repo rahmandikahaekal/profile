@@ -1,15 +1,19 @@
-# Profile
+# Mentoree Profile
 
-Halo, saya Rahmandika Haekal.
+A Rails and Tailwind profile page inspired by a mentor booking interface.
 
-Repository ini digunakan sebagai halaman profil dan tempat menyimpan informasi singkat tentang saya, project, serta catatan pengembangan yang ingin saya tampilkan di GitHub.
+## Stack
 
-## Tentang Repository Ini
+- Ruby 2.5.5
+- Rails 5.2
+- Tailwind CSS via CDN
+- SQLite
 
-- Menjadi langkah awal untuk membangun profil GitHub.
-- Menyimpan dokumentasi singkat tentang project pribadi.
-- Menjadi tempat eksperimen dan pengembangan ke depannya.
+## Run Locally
 
-## Status
+```bash
+bundle install
+bundle exec rails server
+```
 
-First commit untuk menghubungkan folder lokal dengan repository GitHub.
+Open `http://localhost:3000`.

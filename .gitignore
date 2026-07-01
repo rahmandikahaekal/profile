@@ -1,0 +1,24 @@
+# Ignore bundler config.
+/.bundle
+
+# Ignore logs and temp files.
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Ignore local database and storage output.
+/db/*.sqlite3
+/db/*.sqlite3-*
+/storage/*
+!/storage/.keep
+
+# Ignore uploaded files in development.
+/public/uploads
+
+# Ignore credentials generated per machine.
+/config/master.key
+
+# Ignore editor and OS noise.
+.DS_Store
+*.swp
